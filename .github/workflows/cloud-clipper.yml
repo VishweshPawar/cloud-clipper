@@ -15,6 +15,10 @@ on:
         description: 'Maximum clip duration in seconds (default: 120)'
         required: false
         default: '120'
+      language:
+        description: 'Transcription language (auto, hi, en)'
+        required: false
+        default: 'auto'
       direct_file_link:
         description: 'Direct video file link as backup (optional)'
         required: false
@@ -40,8 +44,10 @@ jobs:
           fi
           echo "✅ stream_url provided"
           echo "✅ num_clips = ${{ inputs.num_clips }}"
+          echo "✅ language = ${{ inputs.language }}"
         env:
           STREAM_URL: ${{ inputs.stream_url }}
+          LANGUAGE: ${{ inputs.language }}
 
       # 1.6. Preflight check - verify all dependencies and secrets
       - name: Preflight check
@@ -167,9 +173,9 @@ jobs:
 
       # 4. Save YouTube cookies from secret (optional, for blocked videos)
       - name: Save YouTube cookies
-        if: env.YOUTUBE_COOKIES != ''
         env:
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
+        if: env.YOUTUBE_COOKIES != ''
         run: |
           # SECURITY: Use printf to write, no echo of contents
           printf '%s\n' "${YOUTUBE_COOKIES}" > /tmp/cookies.txt
@@ -251,6 +257,7 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           STREAM_URL: ${{ inputs.stream_url }}
+          LANGUAGE: ${{ inputs.language }}
         run: |
           echo "🎤 Transcribing with Groq Whisper API..."
           # Use only GROQ_API_KEY (TEST_GROQ_KEY does not exist in secrets)
@@ -259,6 +266,7 @@ jobs:
             exit 1
           fi
           echo "Using GROQ_API_KEY secret"
+          echo "Language: $LANGUAGE"
 
           # Extract audio, split into chunks under 24MB (Groq limit ~25MB)
           DURATION=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 source.mp4)
@@ -280,9 +288,9 @@ jobs:
             CHUNK_IDX=$((CHUNK_IDX + 1))
           done
 
-          # Check if we need to retry any chunks due to rate limiting
+          # Transcribe with selected language (auto/hi/en)
           python3 .claude/skills/cloud-clipper/scripts/transcribe.py source.mp4 \
-            --model whisper-large-v3-turbo --language auto --groq-key "$GROQ_API_KEY"
+            --model whisper-large-v3-turbo --language "$LANGUAGE" --groq-key "$GROQ_API_KEY"
 
       # 7. Score best moments
       - name: Score best moments

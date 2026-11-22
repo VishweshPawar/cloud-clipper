@@ -84,9 +84,18 @@ def make_clips():
     data = request.get_json()
     youtube_url = data.get("youtube_url", "")
     num_clips = int(data.get("num_clips", 5))
+    language = data.get("language", "auto")  # auto, hi, en
 
     if not youtube_url:
         return jsonify({"status": "error", "message": "YouTube URL is required"})
+
+    # Allow "hindi" or "english" in the URL text to override dropdown
+    if " hindi" in youtube_url.lower():
+        youtube_url = youtube_url.replace(" hindi", "").replace(" Hindi", "").strip()
+        language = "hi"
+    elif " english" in youtube_url.lower():
+        youtube_url = youtube_url.replace(" english", "").replace(" English", "").strip()
+        language = "en"
 
     # Save config if not already saved
     if not config["api_key"] and data.get("api_key"):
@@ -95,13 +104,13 @@ def make_clips():
         save_config(config)
 
     # Run the pipeline in a background thread
-    thread = threading.Thread(target=run_pipeline, args=(youtube_url, num_clips))
+    thread = threading.Thread(target=run_pipeline, args=(youtube_url, num_clips, language))
     thread.daemon = True
     thread.start()
 
     return jsonify({"status": "started", "message": "Pipeline started in background"})
 
-def run_pipeline(youtube_url, num_clips):
+def run_pipeline(youtube_url, num_clips, language="auto"):
     """Run the full clip pipeline using skill scripts"""
     try:
         # Create work directory with video name
@@ -111,6 +120,7 @@ def run_pipeline(youtube_url, num_clips):
 
         print(f"=== Pipeline started for: {youtube_url} ===")
         print(f"Work directory: {work_dir}")
+        print(f"Language: {language}")
 
         # Step 1: Download using skill's download.py
         print("Step 1: Downloading stream...")
@@ -150,7 +160,7 @@ def run_pipeline(youtube_url, num_clips):
         result = subprocess.run([
             sys.executable, transcribe_script, source_file,
             "--model", "small",  # Groq Whisper via FreeLLMAPI
-            "--language", "auto"
+            "--language", language
         ], capture_output=True, text=True, timeout=900, env=env)
 
         if result.returncode != 0:
