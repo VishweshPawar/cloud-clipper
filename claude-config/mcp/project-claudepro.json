@@ -1,0 +1,16 @@
+{
+  "project": "C:/claudepro",
+  "allowedTools": [],
+  "mcpContextUris": [],
+  "mcpServers": {},
+  "enabledMcpjsonServers": [],
+  "disabledMcpjsonServers": [],
+  "hasTrustDialogAccepted": true,
+  "hasClaudeMdExternalIncludesApproved": false,
+  "hasClaudeMdExternalIncludesWarningShown": false,
+  "githubRepoPaths": {
+    "vishweshpawar/cloud-clipper": [
+      "C:\\claudepro"
+    ]
+  }
+}

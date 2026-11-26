@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# claude-mem annotations
+CLAUDE.md
+
+# skills.sh local installs
+.agents/
+.crush/
+.goose/
+.junie/
+skills-lock.json

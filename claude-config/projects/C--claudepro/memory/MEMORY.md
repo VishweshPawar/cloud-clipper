@@ -1,0 +1,21 @@
+# Memory Index
+
+- [English-Only Output](feedback_language_english.md) — All communication and terminal output must be in English only.
+- [Proactive Skill Usage](feedback_skill_usage.md) — Use the 10 skills proactively (confirm first), except token-optimizer which runs without permission.
+- [User Nickname Boss](user_nickname_boss.md) — Address the user as BOSS.
+- [Clipping Workflow Reference](clipping_workflow_reference.md) — Fantum AI YouTube Shorts clipping workflow and instructions, including the editing process (zooming, captions, post-processing, customization).
+- [GTA Clipper Skill](gta-clipper-skill.md) — Turn stream/VOD links into viral shorts. Use when BOSS pastes a link or asks for shorts. Includes editing process: face-tracking zooms, Hindi captions, post-processing, customization.
+- [Skills List](skills-list.md) — Complete list of available skills and when to use them.
+- [App Project Reminder](app-project-reminder.md) — Daily reminder about the clipping app project starting next month (Dec 2026).
+- [Directive Guardian](directive-guardian) — Skill created to enforce BOSS's standing instructions, memory rules, and token optimization.
+- [Token Totaller](token-totaller) — Skill for monitoring token usage across sessions.
+- [Fleet Auditor](fleet-auditor) — Audits token waste and cost across platforms; identifies patterns and dollar savings.
+- [Token Coach](token-coach) — Coaches a token-efficient Claude Code/Codex setup from usage data.
+- [Token Dashboard](token-dashboard) — Answers past session cost and opens up-to-date dashboard of context usage, quality, history and skills.
+- [Resume Checkpoint](resume-checkpoint) — Pulls a prior session's checkpoint as fenced, scrubbed recovery context when continuing prior work.
+- [Token Opt Undo Steps](token-opt-undo-steps.md) — How to undo the 3 token-optimization changes made 2026-11-18 (empty skills, CLAUDE.md line, REA MCP server).
+- [Navigation Stop](navigation-stop.md) — User navigation sequence: cd to root, then claudepro, then claude command, then stop
+- [Spec Before Build](spec-before-build.md) — Standing rule: write a spec + step-by-step walkthrough with decisions/defaults before doing/building anything on any project
+- [Clip Maker Progress](clip_maker_progress.md) — Clip Maker app built and running; download step works; transcribe step needs testing on 19s test video; pipeline ready for end-to-end test
+- [Reel & Short Downloader (Unfinished)](reel-short-downloader-unfinished.md) — Paused skill to download Instagram Reels + YouTube Shorts with SEO metadata; needs first test link + quantity/date to resume
+- [YouTube Clip Pipeline Closed](youtube-clip-pipeline-closed.md) — Summary of the closed YouTube clip pipeline conversation, archived for future reference

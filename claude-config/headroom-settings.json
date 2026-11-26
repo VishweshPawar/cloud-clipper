@@ -1,0 +1,14 @@
+{
+    "env":  {
+                "ANTHROPIC_BASE_URL":  "http://127.0.0.1:8787",
+                "ANTHROPIC_AUTH_TOKEN":  "YOUR_KEY_HERE",
+                "ANTHROPIC_MODEL":  "auto",
+                "ANTHROPIC_DEFAULT_OPUS_MODEL":  "auto",
+                "ANTHROPIC_DEFAULT_SONNET_MODEL":  "auto",
+                "ANTHROPIC_DEFAULT_HAIKU_MODEL":  "auto",
+                "CLAUDE_CODE_AUTO_COMPACT_WINDOW":  "104857",
+                "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY":  "1",
+                "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC":  "1",
+                "DISABLE_AUTOUPDATER":  "1"
+            }
+}

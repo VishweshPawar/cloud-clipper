@@ -1,0 +1,42 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\DCCXTC4\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-11-17T20:49:29.257Z"
+  },
+  "agentmemory": {
+    "source": {
+      "source": "github",
+      "repo": "rohitg00/agentmemory"
+    },
+    "installLocation": "C:\\Users\\DCCXTC4\\.claude\\plugins\\marketplaces\\agentmemory",
+    "lastUpdated": "2026-11-23T20:15:48.270Z"
+  },
+  "claude-video": {
+    "source": {
+      "source": "github",
+      "repo": "bradautomates/claude-video"
+    },
+    "installLocation": "C:\\Users\\DCCXTC4\\.claude\\plugins\\marketplaces\\claude-video",
+    "lastUpdated": "2026-11-24T02:00:55.727Z"
+  },
+  "compound-engineering-plugin": {
+    "source": {
+      "source": "github",
+      "repo": "EveryInc/compound-engineering-plugin"
+    },
+    "installLocation": "C:\\Users\\DCCXTC4\\.claude\\plugins\\marketplaces\\compound-engineering-plugin",
+    "lastUpdated": "2026-11-24T02:01:49.832Z"
+  },
+  "everything-claude-code": {
+    "source": {
+      "source": "github",
+      "repo": "worldflowai/everything-claude-code"
+    },
+    "installLocation": "C:\\Users\\DCCXTC4\\.claude\\plugins\\marketplaces\\everything-claude-code",
+    "lastUpdated": "2026-11-24T02:03:05.423Z"
+  }
+}

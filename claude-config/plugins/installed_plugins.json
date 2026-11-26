@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "plugins": {
+    "mattpocock-skills@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\DCCXTC4\\.claude\\plugins\\cache\\claude-plugins-official\\mattpocock-skills\\1.3.1",
+        "version": "1.3.1",
+        "installedAt": "2026-11-17T22:14:45.602Z",
+        "lastUpdated": "2026-11-17T22:14:45.602Z",
+        "gitCommitSha": "49dd158d1076134a641b33efb035946536778336"
+      }
+    ],
+    "agentmemory@agentmemory": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\DCCXTC4\\.claude\\plugins\\cache\\agentmemory\\agentmemory\\0.9.33",
+        "version": "0.9.33",
+        "installedAt": "2026-11-23T20:18:07.734Z",
+        "lastUpdated": "2026-11-23T20:18:07.734Z",
+        "gitCommitSha": "5c9e2e698bda138dcb7de50ee4dd3260ee4fb8eb"
+      }
+    ],
+    "watch@claude-video": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\DCCXTC4\\.claude\\plugins\\cache\\claude-video\\watch\\0.3.2",
+        "version": "0.3.2",
+        "installedAt": "2026-11-24T02:00:58.897Z",
+        "lastUpdated": "2026-11-24T02:00:58.897Z",
+        "gitCommitSha": "03ceb42f7fa2c4439aca01752118044baabffb8f"
+      }
+    ],
+    "compound-engineering@compound-engineering-plugin": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\DCCXTC4\\.claude\\plugins\\cache\\compound-engineering-plugin\\compound-engineering\\3.38.3",
+        "version": "3.38.3",
+        "installedAt": "2026-11-24T02:01:58.413Z",
+        "lastUpdated": "2026-11-24T02:01:58.413Z",
+        "gitCommitSha": "fcb5e3adc1890db34f482f73e2449f3c57a2f423"
+      }
+    ],
+    "everything-claude-code@everything-claude-code": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\DCCXTC4\\.claude\\plugins\\cache\\everything-claude-code\\everything-claude-code\\432485ba6b92",
+        "version": "432485ba6b92",
+        "installedAt": "2026-11-24T02:03:08.236Z",
+        "lastUpdated": "2026-11-24T02:03:08.236Z",
+        "gitCommitSha": "432485ba6b92c14fb357276a98957f348bcff9ee"
+      }
+    ]
+  }
+}

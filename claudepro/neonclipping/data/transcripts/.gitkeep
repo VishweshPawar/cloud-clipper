@@ -1,0 +1,2 @@
+# This directory is tracked by git but excludes large recording files
+# See .gitignore for claudepro/neonclipping/data/**/recording.ts exclusion

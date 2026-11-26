@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "PowerShell(git clone *)",
+      "PowerShell(Get-ChildItem C:\\\\claudepro\\\\research -Directory | Select-Object Name; Write-Host \"---\"; if \\(Test-Path C:\\\\claudepro\\\\research\\\\skills\\) { \\(Get-ChildItem C:\\\\claudepro\\\\research\\\\skills\\\\skills -Directory\\).Name -join \", \" }; if \\(Test-Path C:\\\\claudepro\\\\research\\\\token-optimizer\\) { \\(Get-ChildItem C:\\\\claudepro\\\\research\\\\token-optimizer -Directory\\).Name -join \", \" })",
+      "PowerShell(claude doctor *)",
+      "PowerShell(winget install *)",
+      "Skill(loop)",
+      "Agent",
+      "Bash(git *)"
+    ]
+  }
+}
