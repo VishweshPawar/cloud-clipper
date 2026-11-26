@@ -1,0 +1,9 @@
+# Key Names Only - No Values
+# Generated: 2026-11-26
+# This file can be committed to the repo
+
+# Free LLM API (used in .env at repo root)
+API_KEY
+
+# Headroom / Claude Code (used in ~/.claude/settings.json and ~/.claude/headroom-settings.json)
+ANTHROPIC_AUTH_TOKEN
